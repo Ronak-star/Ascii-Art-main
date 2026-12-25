@@ -52,7 +52,7 @@ Getting Started
 
 1. Clone the Repository
 
-[git clone https://github.com/ganeshkaity/Ascii-Art.git](https://github.com/Ronak-star/Ascii-Art-main/edit/main/README.md)
+(https://github.com/Ronak-star/Ascii-Art-main/edit/main/README.md)
 
 2. Navigate to the Project Directory
 
