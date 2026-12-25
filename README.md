@@ -122,12 +122,6 @@ It demonstrates how conventional video frames can be reconstructed through image
 
 Sometimes, a picture doesn't need pixels. It just needs characters.
 
-Author
-
-Ganesh Kaity
-
-- GitHub: "@ganeshkaity" (https://github.com/ganeshkaity)
-- Project Repository: "Ascii-Art" (https://github.com/ganeshkaity/Ascii-Art)
 
 ---
 
